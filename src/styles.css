@@ -324,6 +324,9 @@ body { background: var(--ms-paper); color: var(--ms-ink); }
 .ms-footer-brand-block p { margin-top: 18px; max-width: 34ch; font-size: 15px; line-height: 1.65; }
 .ms-footer-phone { display: block; margin: 22px 0 6px; font-family: var(--font-heading); font-weight: 800; font-size: clamp(30px, 4vw, 44px); letter-spacing: -.04em; color: var(--ms-mint); }
 .ms-footer-domain { font-size: 14px; }
+.ms-footer-address { display: block; margin-top: 18px; font-style: normal; font-size: 14px; line-height: 1.6; }
+.ms-footer-address strong { display: block; color: #fff; font-weight: 600; }
+.ms-footer-address span { display: block; }
 .ms-footer-col h2 { font-family: var(--font-heading); font-size: 17px; font-weight: 700; color: #fff; margin-bottom: 14px; }
 .ms-footer-col a { display: block; padding: 6px 0; font-size: 15px; }
 .ms-footer a:hover { color: #fff; }
@@ -361,6 +364,9 @@ body { background: var(--ms-paper); color: var(--ms-ink); }
 .ms-document-layout aside a:hover { color: var(--ms-violet); }
 .ms-document-body section { padding-bottom: 30px; margin-bottom: 30px; border-bottom: 1.5px solid var(--ms-line); }
 .ms-document-body h2 { font-family: var(--font-heading); font-size: 26px; font-weight: 700; letter-spacing: -.025em; }
+.ms-document-body h3 { margin-top: 22px; font-family: var(--font-heading); font-size: 19px; font-weight: 700; letter-spacing: -.02em; }
+.ms-contact-business { display: block; margin-top: 40px; font-style: normal; line-height: 1.7; color: var(--ms-text); }
+.ms-contact-business strong, .ms-contact-business span { display: block; }
 .ms-document-body p { margin-top: 10px; line-height: 1.75; color: var(--ms-text); max-width: 68ch; }
 .ms-document-back { margin-top: 24px; }
 .ms-contact-hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 72px; align-items: center; margin-bottom: 72px; }

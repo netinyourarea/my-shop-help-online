@@ -51,7 +51,10 @@ export const siteConfig = {
   domain: "MyShopHelp.online",
   phoneLabel: "(844) 376-5742",
   phoneHref: "tel:+18443765742",
+  legalName: "Click Check Studio LLC",
+  addressLines: ["7500 Lester Rd #27-2", "Union City, GA 30291-2346", "United States"],
 };
+const addressInline = siteConfig.addressLines.join(", ");
 const { phoneLabel, phoneHref } = siteConfig;
 
 // Time the visitor first loaded the site, so the popup delay survives page changes.
@@ -232,6 +235,13 @@ export function SiteFooter() {
               {phoneLabel}
             </a>
             <span className="ms-footer-domain">{siteConfig.domain}</span>
+            <address className="ms-footer-address">
+              <span>Managed by</span>
+              <strong>{siteConfig.legalName}</strong>
+              {siteConfig.addressLines.map((line) => (
+                <span key={line}>{line}</span>
+              ))}
+            </address>
           </div>
           <div className="ms-footer-col">
             <h2>Explore</h2>
@@ -257,7 +267,9 @@ export function SiteFooter() {
           deliveries, or outcomes.
         </div>
         <div className="ms-footer-bottom">
-          <span>© 2026 My Shop Help · {siteConfig.domain}</span>
+          <span>
+            © 2026 {siteConfig.legalName} · My Shop Help · {siteConfig.domain}
+          </span>
           <span>Independent. Informational. Here to help you prepare.</span>
         </div>
       </div>
@@ -998,8 +1010,8 @@ const legalPages = {
     eyebrow: "Your information",
     title: "Privacy policy",
     intro:
-      "This policy describes how My Shop Help handles information when you visit this website or contact us. It is written for the service as described here and should be reviewed against actual business practices before publication.",
-    updated: "Last updated: November 2026",
+      "This policy describes how My Shop Help, operated by Click Check Studio LLC, handles information when you visit this website or contact us. It is written for the service as described here and should be reviewed against actual business practices before publication.",
+    updated: "Last updated: December 2026",
     sections: [
       [
         "Information you choose to share",
@@ -1019,7 +1031,7 @@ const legalPages = {
       ],
       [
         "Your choices",
-        "You may choose not to share personal information beyond what is needed to contact you. Privacy rights depend on where you live and the actual business location and practices; [add the applicable rights request process and response contact after confirming them].",
+        "You may choose not to share personal information beyond what is needed to contact you. Privacy rights depend on where you live and on the business's actual practices; [add the applicable rights request process and response contact after confirming them].",
       ],
       [
         "Children and changes",
@@ -1027,7 +1039,7 @@ const legalPages = {
       ],
       [
         "Contact about privacy",
-        "Contact My Shop Help using the details on the Contact page. [Add and confirm a business contact address and the applicable privacy contact before this policy is published.]",
+        "My Shop Help is operated by Click Check Studio LLC, 7500 Lester Rd #27-2, Union City, GA 30291-2346, United States. For privacy questions, contact My Shop Help using the details on the Contact page. [Confirm the applicable privacy contact channel before this policy is published.]",
       ],
     ],
   },
@@ -1035,12 +1047,16 @@ const legalPages = {
     eyebrow: "Before you use our service",
     title: "Terms of service",
     intro:
-      "These terms describe the intended use of the My Shop Help website and general shopping-assistance service. They are a working draft for the service described here and should be reviewed for the actual business and the laws that apply before publication.",
-    updated: "Last updated: November 2026",
+      "These terms describe the use of the My Shop Help website and its independent shopping-assistance service, operated by Click Check Studio LLC (“Click Check Studio,” “we,” or “us”) of Union City, Georgia, United States. They should be reviewed by a qualified professional for the laws that apply before being relied on.",
+    updated: "Last updated: December 2026",
     sections: [
       [
         "What My Shop Help provides",
-        "My Shop Help offers independent, general informational guidance to help consumers organize information and prepare questions about common online-shopping issues. We may suggest information to review and ways to prepare for contacting the retailer or service provider involved.",
+        "My Shop Help, operated by Click Check Studio LLC, offers independent shopping assistance, product information, comparison, and referral guidance. It helps consumers organize information and prepare questions about common online-shopping issues, and may suggest information to review and ways to prepare for contacting the retailer or service provider involved.",
+      ],
+      [
+        "Third-party retailers and external websites",
+        "Our pages may mention or link to third-party retailers, brands, and websites. Those businesses are independent of My Shop Help. Their products, prices, availability, checkout, payment, shipping, returns, and customer service are governed by their own terms and policies, and their websites may have separate privacy policies. We do not control or endorse external websites, and we are not responsible for their content or practices. Please review them before you rely on them or make a purchase.",
       ],
       [
         "Independent service and limits",
@@ -1064,11 +1080,31 @@ const legalPages = {
       ],
       [
         "Details to confirm",
-        "[Add confirmed governing-law, dispute-resolution, limitation-of-liability, company identity, and service-contact language after obtaining appropriate legal review. Do not treat this draft as a complete jurisdiction-specific contract.]",
+        "[Add confirmed governing-law, dispute-resolution, and limitation-of-liability language after obtaining appropriate legal review. Do not treat this draft as a complete contract.]",
+      ],
+      [
+        "Georgia Consumer Shopping Policy",
+        [
+          "This section applies to visitors and customers located in Georgia, United States, and supplements the rest of these terms. It describes how My Shop Help approaches shopping-related information. It does not replace or override any applicable Georgia or federal law, it does not waive any consumer right that the law protects, and not every provision applies to every situation or transaction.",
+          "### A. Consumer protection",
+          "We aim to provide clear and transparent shopping-related information, to avoid deceptive advertising and misleading product claims, and to describe product information and available offers accurately. We do not make unsupported guarantees.",
+          "### B. Product information and pricing",
+          "Product details shown by My Shop Help reflect information supplied by the relevant retailer. Where applicable, we aim to communicate prices, discounts, taxes, and additional charges accurately. Prices, discounts, availability, and promotions are set by third-party sellers and can change at any time, and we cannot guarantee they will remain unchanged. Please confirm the final price and total cost with the actual seller before you complete a purchase.",
+          "### C. Orders and payments",
+          "My Shop Help provides shopping assistance and information. We do not process orders or payments through this website. When you buy through an external retailer, that retailer is responsible for order processing and payment, and its terms apply to your purchase.",
+          "### D. Shipping and delivery",
+          "Shipping fees, delivery estimates, tracking, and fulfillment conditions are determined by the relevant seller. Please review the retailer’s shipping policy before you buy. We do not promise any specific delivery date.",
+          "### E. Returns, refunds, and exchanges",
+          "Return, exchange, cancellation, and refund procedures depend on the relevant retailer’s policies and on applicable law. For an order-specific return, exchange, or refund request, please contact the retailer responsible for that order. My Shop Help does not set a return window and does not guarantee any refund. Your applicable consumer rights are preserved.",
+          "### F. Customer support",
+          "My Shop Help provides general shopping guidance and assistance. You can reach our team using the details on the Contact page. For order-specific payment, shipping, or refund disputes, please contact the actual retailer, who has the order records and the authority to resolve them.",
+          "### G. Applicable Georgia laws",
+          "Consumer shopping practices in Georgia may be subject to the Georgia Fair Business Practices Act (O.C.G.A. §§ 10-1-390 et seq.), as well as other Georgia and federal laws that apply to a particular situation. Nothing in this policy limits the rights or remedies those laws may give you. This policy is general information and not legal advice.",
+        ],
       ],
       [
         "Contact",
-        "For questions about these terms, use the contact details on the Contact page. The terms should display a confirmed effective date and be made available before the service is used.",
+        "My Shop Help is operated by Click Check Studio LLC, 7500 Lester Rd #27-2, Union City, GA 30291-2346, United States. For questions about these terms, use the contact details on the Contact page.",
       ],
     ],
   },
@@ -1076,12 +1112,28 @@ const legalPages = {
     eyebrow: "Clear about what we do",
     title: "Disclaimer",
     intro:
-      "A straightforward description of the boundaries of My Shop Help’s independent shopping-assistance service.",
-    updated: "Last updated: November 2026",
+      "A straightforward description of the boundaries of My Shop Help’s independent shopping-assistance service, operated by Click Check Studio LLC.",
+    updated: "Last updated: December 2026",
     sections: [
       [
         "Independent informational assistance",
-        "My Shop Help is an independent assistance and informational service. We are not a retailer, marketplace, payment processor, delivery company, or official retailer support service, and we are not affiliated with or endorsed by those businesses.",
+        "My Shop Help is an independent shopping assistance, product information, comparison, and referral service. We are not an internet service provider, retailer, manufacturer, utility, government agency, marketplace, payment processor, delivery company, or official retailer support service.",
+      ],
+      [
+        "Relationship with retailers and brands",
+        "My Shop Help is not officially affiliated with or endorsed by any third-party retailer, brand, or manufacturer unless an actual relationship is clearly stated. Any retailer or brand names mentioned belong to their respective owners and are used only to describe the topic of the information.",
+      ],
+      [
+        "Third-party information and services",
+        "Product information, availability, specifications, pricing, discounts, shipping details, and promotions come from third parties and may change without notice. They may be incomplete or out of date. Please verify the final product details and purchase conditions with the actual retailer before you buy.",
+      ],
+      [
+        "Purchases, payments, and returns",
+        "Purchases made with a third-party retailer, including payments, shipping, returns, exchanges, and refunds, are governed by that retailer’s policies. My Shop Help does not control transactions processed directly by third-party retailers.",
+      ],
+      [
+        "External websites",
+        "Links to external websites are provided for convenience. Those websites may have their own privacy policies and terms, which we do not control and encourage you to read.",
       ],
       [
         "No access to external accounts",
@@ -1105,7 +1157,7 @@ const legalPages = {
       ],
       [
         "Contact",
-        "For questions about this disclaimer or independent guidance, visit our Contact page. [Confirm and publish appropriate contact details before launch.]",
+        "This disclaimer applies to My Shop Help, operated by Click Check Studio LLC, 7500 Lester Rd #27-2, Union City, GA 30291-2346, United States. For questions, visit our Contact page.",
       ],
     ],
   },
@@ -1138,7 +1190,13 @@ export function LegalPage({ page }: { page: LegalPageName }) {
               {content.sections.map(([title, copy]) => (
                 <section id={toSlug(title)} key={title}>
                   <h2>{title}</h2>
-                  <p>{copy}</p>
+                  {(typeof copy === "string" ? [copy] : copy).map((para) =>
+                    para.startsWith("### ") ? (
+                      <h3 key={para}>{para.slice(4)}</h3>
+                    ) : (
+                      <p key={para}>{para}</p>
+                    ),
+                  )}
                 </section>
               ))}
             </div>
@@ -1207,6 +1265,10 @@ export function ContactPage() {
               </a>
             </div>
           </div>
+          <address className="ms-contact-business">
+            <strong>{siteConfig.legalName}</strong>
+            <span>{addressInline}</span>
+          </address>
         </div>
       </main>
       <SiteFooter />
